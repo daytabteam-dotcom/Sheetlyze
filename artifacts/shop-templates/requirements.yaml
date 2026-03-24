@@ -1,0 +1,12 @@
+packages:
+  "framer-motion": "For premium smooth page transitions and scroll reveals"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes safely"
+  "@hookform/resolvers": "Required for forms if needed later"
+  "canvas-confetti": "For celebration effect on the download page"
+  "@types/canvas-confetti": "Types for canvas-confetti"
+
+notes:
+  - Using provided public images and video for the product presentation
+  - Paddle.js will be loaded dynamically from CDN
+  - Expects window.PADDLE_ENV, window.PADDLE_CLIENT_TOKEN, window.PADDLE_PRICE_ID for checkout
