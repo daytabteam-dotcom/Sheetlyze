@@ -1,0 +1,90 @@
+Optimize my existing website “Sheetlyze” for SEO so it can rank on Google search results for keywords related to Google Sheets templates, shop management templates, and productivity tools.
+
+Apply the following improvements:
+
+1. Meta Tags & Head SEO
+- Add unique <title> and <meta description> for each page.
+- Example:
+  Title: "Sheetlyze | Shop Management Google Sheet Template for Business & Inventory"
+  Description: "Manage products, expenses, orders, and dashboards بسهولة with our powerful Google Sheet template. One-time purchase, instant download."
+- Add keywords like: Google Sheets template, shop management template, inventory tracker, business dashboard.
+
+2. Open Graph & Social Sharing
+- Add Open Graph tags (og:title, og:description, og:image, og:url).
+- Ensure links look attractive when shared on social media.
+
+3. Structured Data (Schema Markup)
+- Add JSON-LD schema for:
+  - Product (name, description, price = $30, availability)
+  - Organization (Sheetlyze brand)
+- This helps Google understand the product better.
+
+4. Image SEO
+- Add descriptive alt text to all images:
+  Example: "Shop management Google Sheet dashboard with sales and expense tracking"
+- Compress images for faster loading.
+
+5. Page Speed Optimization
+- Minify CSS and JS.
+- Lazy load images.
+- Optimize for fast load time (important for ranking).
+
+6. Clean URL Structure
+- Use SEO-friendly URLs:
+  /shop-management-template
+  /privacy-policy
+  /terms-and-conditions
+
+7. Heading Structure
+- Use proper hierarchy:
+  H1: Main product title
+  H2: Features, benefits
+  H3: Details
+- Include keywords naturally in headings.
+
+8. Content Optimization
+- Add a section describing:
+  - Who this template is for (small businesses, shop owners, dropshippers)
+  - Benefits (save time, manage inventory, track expenses)
+  - Use cases (online shop, physical store, FB shop integration)
+- Include keywords naturally without stuffing.
+
+9. Internal Linking
+- Add links between:
+  - Home → Product page
+  - Footer → Privacy Policy & Terms
+- Helps Google crawl the site better.
+
+10. Sitemap & Robots.txt
+- Generate sitemap.xml and robots.txt.
+- Allow Google indexing.
+
+11. Mobile Optimization
+- Ensure fully responsive design.
+- Buttons and layout optimized for mobile users.
+
+12. Add Favicon & Branding
+- Add favicon with Sheetlyze branding.
+
+13. Add Call-to-Actions for SEO Conversion
+- Use strong CTA buttons:
+  “Buy Now – Instant Download”
+  “Get Your Shop Dashboard Now”
+- Place CTAs above the fold.
+
+14. Add Simple Blog Section (Optional but recommended)
+- Create a basic blog page to add articles like:
+  - “How to manage a small business with Google Sheets”
+  - “Best inventory tracking methods”
+- Helps bring organic traffic.
+
+15. Google Analytics & Search Console Ready
+- Prepare the code to easily connect Google Analytics.
+- Add placeholder for Google Search Console verification.
+
+Make sure the final website is:
+- Fast
+- Mobile-friendly
+- SEO-optimized
+- Clean and modern (with rich green brand color)
+- Designed to convert visitors into buyers

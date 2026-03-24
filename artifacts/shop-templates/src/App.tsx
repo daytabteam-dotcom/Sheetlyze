@@ -1,4 +1,4 @@
-import { Switch, Route, Router as WouterRouter } from "wouter";
+import { Switch, Route, Router as WouterRouter, Redirect } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -26,7 +26,9 @@ function Router() {
       <Route path="/download/:token" component={DownloadPage} />
       <Route path="/pricing" component={Pricing} />
       <Route path="/privacy" component={PrivacyPolicy} />
+      <Route path="/privacy-policy"><Redirect to="/privacy" /></Route>
       <Route path="/terms" component={TermsAndConditions} />
+      <Route path="/terms-and-conditions"><Redirect to="/terms" /></Route>
       <Route component={NotFound} />
     </Switch>
   );
