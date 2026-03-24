@@ -82,7 +82,7 @@ app.get("/api/config", (_req: Request, res: Response) => {
   res.json({
     paddleClientToken: process.env["PADDLE_CLIENT_TOKEN"] ?? "",
     paddlePriceId: process.env["PADDLE_PRICE_ID"] ?? "",
-    paddleEnv: process.env["PADDLE_ENV"] ?? "sandbox",
+    paddleEnv: process.env["PADDLE_ENV"] ?? "production",
   });
 });
 
