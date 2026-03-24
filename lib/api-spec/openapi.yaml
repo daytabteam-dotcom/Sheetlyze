@@ -1,22 +1,24 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: Digital Templates Store API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: purchases
+    description: Purchase and download operations
+  - name: paddle
+    description: Paddle webhook
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,6 +26,77 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /paddle/webhook:
+    post:
+      operationId: paddleWebhook
+      tags: [paddle]
+      summary: Paddle webhook handler
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: true
+      responses:
+        "200":
+          description: Webhook processed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WebhookResponse"
+
+  /download/{token}:
+    get:
+      operationId: getDownload
+      tags: [purchases]
+      summary: Get download link for a purchased template
+      parameters:
+        - name: token
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Download info
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DownloadInfo"
+        "404":
+          description: Invalid or expired token
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /verify-purchase:
+    post:
+      operationId: verifyPurchase
+      tags: [purchases]
+      summary: Verify a purchase by email and get download token
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/VerifyPurchaseRequest"
+      responses:
+        "200":
+          description: Purchase verified
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/VerifyPurchaseResponse"
+        "404":
+          description: Purchase not found
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +107,54 @@ components:
       required:
         - status
 
+    WebhookResponse:
+      type: object
+      properties:
+        received:
+          type: boolean
+      required:
+        - received
+
+    DownloadInfo:
+      type: object
+      properties:
+        templateName:
+          type: string
+        downloadUrl:
+          type: string
+        expiresAt:
+          type: string
+      required:
+        - templateName
+        - downloadUrl
+        - expiresAt
+
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+        - error
+
+    VerifyPurchaseRequest:
+      type: object
+      properties:
+        email:
+          type: string
+        productId:
+          type: string
+      required:
+        - email
+
+    VerifyPurchaseResponse:
+      type: object
+      properties:
+        verified:
+          type: boolean
+        downloadToken:
+          type: string
+        templateName:
+          type: string
+      required:
+        - verified
