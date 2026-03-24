@@ -135,7 +135,7 @@ export default function Home() {
           >
             <div className="aspect-video w-full rounded-2xl overflow-hidden bg-muted relative group">
               <video 
-                src="/0223_1774312997180.mp4" 
+                src="/demo.mp4" 
                 autoPlay 
                 loop 
                 muted 
