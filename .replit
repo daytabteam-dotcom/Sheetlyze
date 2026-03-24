@@ -28,3 +28,4 @@ timeoutMs = 20000
 [userenv]
 
 [userenv.shared]
+SITE_URL = "https://1ffad095-bb40-4d6b-b5d9-69d93db7c610-00-czbcp4m3u427.spock.replit.dev"
