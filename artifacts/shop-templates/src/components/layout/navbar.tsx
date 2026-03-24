@@ -20,6 +20,12 @@ export function Navbar() {
 
         <div className="flex items-center gap-4">
           <Link
+            href="/blog"
+            className="hidden sm:block text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200"
+          >
+            Blog
+          </Link>
+          <Link
             href="/pricing"
             className="hidden sm:block text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200"
           >

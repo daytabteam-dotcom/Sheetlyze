@@ -118,3 +118,34 @@
     @apply font-bold tracking-tight text-foreground;
   }
 }
+
+@layer components {
+  .prose-content {
+    @apply text-foreground leading-relaxed;
+    font-size: 1.0625rem;
+    line-height: 1.8;
+  }
+  .prose-content h2 {
+    font-family: var(--font-display);
+    @apply text-2xl font-bold tracking-tight text-foreground mt-10 mb-4;
+  }
+  .prose-content h3 {
+    font-family: var(--font-display);
+    @apply text-xl font-bold tracking-tight text-foreground mt-8 mb-3;
+  }
+  .prose-content p {
+    @apply text-muted-foreground mb-5;
+  }
+  .prose-content ul {
+    @apply list-disc list-outside pl-6 mb-5 space-y-2 text-muted-foreground;
+  }
+  .prose-content ul li {
+    @apply leading-relaxed;
+  }
+  .prose-content strong {
+    @apply font-semibold text-foreground;
+  }
+  .prose-content a {
+    @apply text-primary underline underline-offset-2 hover:opacity-80 transition-opacity;
+  }
+}

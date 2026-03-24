@@ -8,6 +8,8 @@ import DownloadPage from "@/pages/download";
 import PrivacyPolicy from "@/pages/privacy";
 import TermsAndConditions from "@/pages/terms";
 import Pricing from "@/pages/pricing";
+import Blog from "@/pages/blog";
+import BlogPost from "@/pages/blog-post";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient({
@@ -25,6 +27,8 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/download/:token" component={DownloadPage} />
       <Route path="/pricing" component={Pricing} />
+      <Route path="/blog/:slug" component={BlogPost} />
+      <Route path="/blog" component={Blog} />
       <Route path="/privacy" component={PrivacyPolicy} />
       <Route path="/privacy-policy"><Redirect to="/privacy" /></Route>
       <Route path="/terms" component={TermsAndConditions} />

@@ -19,6 +19,7 @@ export function Footer() {
             © {new Date().getFullYear()} Sheetlyze. All rights reserved.
           </p>
           <div className="flex gap-4 text-sm font-medium text-muted-foreground">
+            <Link href="/blog" className="hover:text-primary transition-colors">Blog</Link>
             <a href="mailto:aidaramezanitr@gmail.com" className="hover:text-primary transition-colors">Support</a>
             <Link href="/terms" className="hover:text-primary transition-colors">Terms</Link>
             <Link href="/privacy" className="hover:text-primary transition-colors">Privacy</Link>
