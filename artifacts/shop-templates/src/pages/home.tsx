@@ -51,7 +51,7 @@ const audiences = [
   {
     icon: TrendingUp,
     title: "Small Business Owners",
-    description: "Get a complete picture of your business health — revenue, costs, profit — in one Google Sheet.",
+    description: "Get a complete picture of your business health, revenue, costs, profit, in one Google Sheet.",
   },
 ];
 
@@ -112,7 +112,7 @@ export default function Home() {
                 transition={{ duration: 0.5, delay: 0.2 }}
                 className="text-xl text-muted-foreground mb-10 leading-relaxed max-w-2xl mx-auto"
               >
-                The complete shop management Google Sheet template for small businesses. Track inventory, orders, and expenses — and sync directly with your Facebook and WhatsApp catalogs.
+                The complete shop management Google Sheet template for small businesses. Track inventory, orders, and expenses, and sync directly with your Facebook and WhatsApp catalogs.
               </motion.p>
               
               <motion.div 
@@ -124,9 +124,9 @@ export default function Home() {
                 <button
                   onClick={openCheckout}
                   className="w-full sm:w-auto px-8 py-4 rounded-full font-bold text-lg bg-primary text-primary-foreground shadow-xl shadow-primary/25 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 active:translate-y-0 transition-all duration-200 flex items-center justify-center gap-2"
-                  aria-label="Buy the Shop Management Google Sheet template for $30 — instant download"
+                  aria-label="Buy the Shop Management Google Sheet template for $30, instant download"
                 >
-                  Get Instant Access — $30
+                  Get Instant Access, $30
                 </button>
                 <a 
                   href="#preview"
@@ -178,7 +178,7 @@ export default function Home() {
             <div className="text-center mb-16">
               <h2 className="text-3xl font-bold mb-4">Everything you need to run your shop</h2>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                Carefully designed sheets that talk to each other. No coding required — just open and start managing.
+                Carefully designed sheets that talk to each other. No coding required, just open and start managing.
               </p>
             </div>
 
@@ -197,7 +197,7 @@ export default function Home() {
                   </div>
                   <div className="p-6 bg-white">
                     <h3 className="text-xl font-bold mb-2">Business Dashboard Overview</h3>
-                    <p className="text-muted-foreground">Get a bird's eye view of your business health, top products, and recent orders — all updated in real-time.</p>
+                    <p className="text-muted-foreground">Get a bird's eye view of your business health, top products, and recent orders, all updated in real-time.</p>
                   </div>
                 </div>
                 
@@ -263,7 +263,7 @@ export default function Home() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="mb-16 text-center max-w-2xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">Packed with powerful features</h2>
-              <p className="text-muted-foreground text-lg">Designed for shop owners who need a system that works straight out of the box — no setup, no code.</p>
+              <p className="text-muted-foreground text-lg">Designed for shop owners who need a system that works straight out of the box, no setup, no code.</p>
             </div>
             
             <motion.div 
@@ -296,7 +296,7 @@ export default function Home() {
             <div className="text-center mb-16">
               <h2 className="text-3xl md:text-4xl font-bold mb-4">Built for real business owners</h2>
               <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                Whether you sell online, in-store, or through social media — this Google Sheet template adapts to your workflow.
+                Whether you sell online, in-store, or through social media, this Google Sheet template adapts to your workflow.
               </p>
             </div>
 
@@ -378,9 +378,9 @@ export default function Home() {
               <button
                 onClick={openCheckout}
                 className="w-full py-4 rounded-xl font-bold text-lg bg-white text-primary shadow-xl hover:scale-[1.02] hover:shadow-2xl transition-all duration-200"
-                aria-label="Buy the Shop Management Google Sheet template — instant download for $30"
+                aria-label="Buy the Shop Management Google Sheet template, instant download for $30"
               >
-                Buy Now — Instant Download
+                Buy Now, Instant Download
               </button>
               <p className="text-white/60 text-xs mt-4">Secure checkout · One-time payment · Instant access</p>
             </div>

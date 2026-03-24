@@ -121,7 +121,7 @@ export default function BlogPost() {
             <div>
               <p className="text-xs font-semibold text-primary uppercase tracking-wider mb-1">Featured Tool</p>
               <h3 className="text-xl font-bold text-foreground mb-1">Get the Shop Management Template</h3>
-              <p className="text-sm text-muted-foreground">Inventory, orders, expenses, and social catalog sync — in one Google Sheet.</p>
+              <p className="text-sm text-muted-foreground">Inventory, orders, expenses, and social catalog sync, in one Google Sheet.</p>
             </div>
             <Link
               href="/"

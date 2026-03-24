@@ -40,7 +40,7 @@ export function useSeo({ title, description, canonical, ogImage }: SeoOptions) {
     }
 
     return () => {
-      document.title = "Sheetlyze | Shop Management Google Sheet Template — Inventory, Orders & Dashboard";
+      document.title = "Sheetlyze | Shop Management Google Sheet Template, Inventory, Orders & Dashboard";
     };
   }, [title, description, canonical, ogImage]);
 }

@@ -18,7 +18,7 @@ const fadeUp = {
 
 export default function Blog() {
   useSeo({
-    title: "Blog | Sheetlyze — Google Sheets Tips for Shop Owners",
+    title: "Blog | Sheetlyze, Google Sheets Tips for Shop Owners",
     description:
       "Practical guides and tips for managing your shop with Google Sheets. Learn inventory tracking, order management, and social catalog sync strategies.",
     canonical: "https://sheetlyze.replit.app/blog",
@@ -57,7 +57,7 @@ export default function Blog() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-lg text-muted-foreground max-w-2xl mx-auto"
             >
-              Practical tips on managing inventory, tracking expenses, and growing your shop — using Google Sheets.
+              Practical tips on managing inventory, tracking expenses, and growing your shop, using Google Sheets.
             </motion.p>
           </div>
         </section>
@@ -133,7 +133,7 @@ export default function Blog() {
               href="/"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full font-bold bg-white text-primary shadow-xl hover:scale-[1.02] hover:shadow-2xl transition-all duration-200"
             >
-              Get the Template — $30
+              Get the Template, $30
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

@@ -31,7 +31,7 @@ export default function DownloadPage() {
   const [autoDownloaded, setAutoDownloaded] = useState(false);
   const hasCelebrated = useRef(false);
 
-  // Retry up to 5 times with 3s delay — Paddle API verification can take a moment
+  // Retry up to 5 times with 3s delay, Paddle API verification can take a moment
   useEffect(() => {
     if (!token) { setIsLoading(false); setError("No token provided"); return; }
 

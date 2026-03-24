@@ -139,7 +139,7 @@ export default function Pricing() {
                   onClick={openCheckout}
                   className="w-full py-4 rounded-xl font-bold text-lg bg-white text-primary shadow-xl hover:scale-[1.02] hover:shadow-2xl transition-all duration-200"
                 >
-                  Buy Now — $30
+                  Buy Now, $30
                 </button>
 
                 <div className="mt-4 flex items-center justify-center gap-2 text-xs text-primary-foreground/60">
@@ -252,7 +252,7 @@ export default function Pricing() {
                 onClick={openCheckout}
                 className="px-10 py-4 rounded-full font-bold text-lg bg-primary text-primary-foreground shadow-xl shadow-primary/25 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-1 active:translate-y-0 transition-all duration-200"
               >
-                Get Instant Access — $30
+                Get Instant Access, $30
               </button>
               <p className="mt-4 text-sm text-muted-foreground flex items-center justify-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-primary" />
