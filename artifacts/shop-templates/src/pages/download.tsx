@@ -2,7 +2,7 @@ import { useEffect, useState, useRef } from "react";
 import { useRoute } from "wouter";
 import { motion } from "framer-motion";
 import confetti from "canvas-confetti";
-import { Download, CheckCircle, AlertCircle, ArrowLeft, Loader2, FileSpreadsheet, Mail } from "lucide-react";
+import { Download, CheckCircle, AlertCircle, ArrowLeft, Loader2, FileSpreadsheet } from "lucide-react";
 import { Link } from "wouter";
 
 interface DownloadInfo {
@@ -180,13 +180,6 @@ export default function DownloadPage() {
                   <button onClick={handleDownload} className="text-primary font-medium underline underline-offset-2">
                     click here to download
                   </button>.
-                </p>
-              </div>
-
-              <div className="bg-muted/50 border border-border rounded-2xl p-4 flex items-start gap-3 mb-6">
-                <Mail className="w-4 h-4 text-muted-foreground shrink-0 mt-0.5" />
-                <p className="text-sm text-muted-foreground">
-                  A download link has also been sent to your email for future access.
                 </p>
               </div>
 
