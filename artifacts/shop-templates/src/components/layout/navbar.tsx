@@ -19,9 +19,12 @@ export function Navbar() {
         </Link>
 
         <div className="flex items-center gap-4">
-          <div className="hidden sm:block text-sm font-medium text-muted-foreground mr-2">
-            $30 Lifetime Access
-          </div>
+          <Link
+            href="/pricing"
+            className="hidden sm:block text-sm font-medium text-muted-foreground hover:text-foreground transition-colors duration-200"
+          >
+            Pricing
+          </Link>
           <button
             onClick={openCheckout}
             className="px-5 py-2.5 rounded-full font-semibold text-sm bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200"
