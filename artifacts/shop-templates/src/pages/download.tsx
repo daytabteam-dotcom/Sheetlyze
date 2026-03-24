@@ -138,11 +138,10 @@ export default function DownloadPage() {
               We couldn't verify your purchase. This sometimes happens if the payment is still processing.
             </p>
             <p className="text-muted-foreground mb-8 text-sm">
-              Please contact us at{" "}
-              <a href="mailto:aidaramezanitr@gmail.com" className="text-primary underline">
+              If you couldn't download the file, reach out for support:{" "}
+              <a href="mailto:aidaramezanitr@gmail.com" className="text-primary underline underline-offset-2">
                 aidaramezanitr@gmail.com
-              </a>{" "}
-              and we'll send you the download link manually.
+              </a>
             </p>
             <Link href="/" className="px-6 py-3 rounded-xl font-medium bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-colors">
               Return to Store
@@ -201,6 +200,13 @@ export default function DownloadPage() {
 
               <p className="text-center text-xs text-muted-foreground mt-4">
                 Link valid until: {new Date(data.expiresAt).toLocaleDateString()}
+              </p>
+
+              <p className="text-center text-xs text-muted-foreground mt-3">
+                If you couldn't download the file, reach out for support:{" "}
+                <a href="mailto:aidaramezanitr@gmail.com" className="text-primary underline underline-offset-2">
+                  aidaramezanitr@gmail.com
+                </a>
               </p>
             </div>
           </div>
