@@ -59,8 +59,8 @@ export function usePaddleCheckout() {
       script.onload = () => {
         if (!window.Paddle || cancelled) return;
 
-        if (config.env && config.env !== '') {
-          window.Paddle.Environment.set(config.env);
+        if (config.env === 'sandbox') {
+          window.Paddle.Environment.set('sandbox');
         }
 
         if (config.clientToken && config.clientToken !== '') {
@@ -72,6 +72,9 @@ export function usePaddleCheckout() {
                 if (transactionId) {
                   setLocation(`/download/${transactionId}`);
                 }
+              }
+              if (data.name === 'checkout.error') {
+                console.error('[Paddle] Checkout error:', JSON.stringify(data));
               }
             },
           });
