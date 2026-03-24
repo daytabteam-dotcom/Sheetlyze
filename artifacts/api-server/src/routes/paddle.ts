@@ -49,7 +49,28 @@ router.post("/webhook", async (req: Request, res: Response) => {
     if (eventType === "transaction.completed") {
       const data = event.data;
       const orderId = data?.id as string;
-      const email = data?.customer?.email as string | undefined ?? data?.details?.contacts?.[0]?.email as string | undefined;
+      let email: string | undefined =
+        data?.customer?.email ??
+        data?.details?.contacts?.[0]?.email;
+
+      // If email missing from webhook payload, fetch it via the Paddle API
+      if (!email && orderId) {
+        try {
+          const apiKey = process.env["PADDLE_API_KEY"];
+          if (apiKey) {
+            const txRes = await fetch(`https://api.paddle.com/transactions/${orderId}?include=customer`, {
+              headers: { Authorization: `Bearer ${apiKey}` },
+            });
+            if (txRes.ok) {
+              const txJson = await txRes.json() as any;
+              email = txJson?.data?.customer?.email;
+            }
+          }
+        } catch (fetchErr) {
+          req.log.warn({ fetchErr }, "Failed to fetch customer email from Paddle API");
+        }
+      }
+
       const priceId = data?.items?.[0]?.price?.id as string | undefined;
       const productName = data?.items?.[0]?.price?.description as string | undefined ?? "Shop Management Google Sheet";
 

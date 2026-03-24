@@ -46,7 +46,7 @@ async function verifyPaddleTransaction(transactionId: string): Promise<{
   if (!apiKey) return null;
 
   try {
-    const res = await fetch(`https://api.paddle.com/transactions/${transactionId}`, {
+    const res = await fetch(`https://api.paddle.com/transactions/${transactionId}?include=customer`, {
       headers: { Authorization: `Bearer ${apiKey}` },
     });
     if (!res.ok) return null;
