@@ -3,6 +3,7 @@ import crypto from "crypto";
 import { db, purchasesTable } from "@workspace/db";
 import { eq } from "drizzle-orm";
 import { logger } from "../lib/logger";
+import { sendDownloadEmail } from "../lib/email";
 
 const router: IRouter = Router();
 
@@ -72,6 +73,7 @@ router.post("/webhook", async (req: Request, res: Response) => {
           completed: true,
         });
         req.log.info({ orderId, email }, "Purchase recorded");
+        await sendDownloadEmail(email.toLowerCase(), downloadToken, productName);
       }
     }
 
