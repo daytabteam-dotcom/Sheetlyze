@@ -1,0 +1,100 @@
+Fix and improve the structured data (JSON-LD schema) on my website "Sheetlyze" to resolve Google Search Console issues and fully optimize for product rich results.
+
+Requirements:
+
+1. Add complete Product schema using JSON-LD inside <head>
+
+Include the following fields:
+
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Shop Management Google Sheet Template",
+  "image": [
+    "https://sheetlyze.replit.app/images/template-preview.png"
+  ],
+  "description": "A complete Google Sheets template to manage products, orders, expenses, and business performance with a clean dashboard. Includes a synced sheet for managing products across platforms.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Sheetlyze"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://sheetlyze.replit.app/",
+    "priceCurrency": "USD",
+    "price": "30",
+    "priceValidUntil": "2027-01-01",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "TR",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+    },
+
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "0",
+        "currency": "USD"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "Worldwide"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "HUR"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 0,
+          "unitCode": "HUR"
+        }
+      }
+    }
+  },
+
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "12"
+  },
+
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "Small Business Owner"
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5"
+      },
+      "reviewBody": "This template helped me organize my entire business in one place. Super easy to use and very powerful."
+    }
+  ]
+}
+
+2. Make sure:
+- The image URL is valid and accessible
+- The schema is included only once per page
+- It is placed inside <head> tag
+- It updates dynamically if product data changes (optional)
+
+3. Keep the design untouched — only improve SEO structured data.
+
+Goal:
+Fix all Google Search Console errors and warnings for:
+- Merchant listings
+- Product snippets
+
+Ensure the website becomes eligible for rich results in Google search.

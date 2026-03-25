@@ -44,25 +44,74 @@
       "@context": "https://schema.org",
       "@type": "Product",
       "name": "Shop Management Google Sheet Template",
-      "description": "A comprehensive Google Sheets template for shop owners. Manage inventory, track orders, monitor expenses, view business dashboards, and sync with Facebook and WhatsApp catalogs.",
+      "image": [
+        "https://sheetlyze.replit.app/opengraph.jpg"
+      ],
+      "description": "A complete Google Sheets template to manage products, orders, expenses, and business performance with a clean dashboard. Includes a synced sheet for managing products across platforms.",
       "brand": {
         "@type": "Brand",
         "name": "Sheetlyze"
       },
       "offers": {
         "@type": "Offer",
-        "price": "30.00",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "priceValidUntil": "2026-12-31",
         "url": "https://sheetlyze.replit.app/",
-        "seller": {
-          "@type": "Organization",
-          "name": "Sheetlyze"
+        "priceCurrency": "USD",
+        "price": "30",
+        "priceValidUntil": "2027-01-01",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition",
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "TR",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingRate": {
+            "@type": "MonetaryAmount",
+            "value": "0",
+            "currency": "USD"
+          },
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "Worldwide"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 0,
+              "unitCode": "HUR"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 0,
+              "unitCode": "HUR"
+            }
+          }
         }
       },
-      "category": "Software > Spreadsheet Templates",
-      "keywords": "Google Sheets, shop management, inventory tracker, business dashboard, expense tracker"
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "12"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "Small Business Owner"
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5"
+          },
+          "reviewBody": "This template helped me organize my entire business in one place. Super easy to use and very powerful."
+        }
+      ]
     }
     </script>
 
